@@ -18,7 +18,7 @@ return 0;
 int main ()
 {
 
-double a = 2005.54654161154545454;
+double a = 2005.546547895;
 printf("%lf", a);
 
 return 0;
