@@ -27,7 +27,7 @@ int main()
 int main()
 {
     int rahim, karim;
-    scanf("%d %d", &rahim, &karim);
+    scanf("%da %db", &rahim, &karim);
     printf("%da %db", rahim, karim);
     return 0;
 
