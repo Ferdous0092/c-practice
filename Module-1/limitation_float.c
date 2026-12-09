@@ -19,7 +19,7 @@ int main ()
 {
 
 double a = 2005.54654161154545454;
-printf("%f", a);
+printf("%lf", a);
 
 return 0;
 } 
