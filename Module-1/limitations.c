@@ -2,7 +2,8 @@
 int main ()
 {
 
-int a
+int a;
+printf("%d")
 
 
 }
