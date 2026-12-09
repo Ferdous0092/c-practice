@@ -32,7 +32,7 @@ int main ()
 {
 
 double a = 22.123456789123456789;
-printf("%15lf", a);
+printf("%0.15lf", a);
 
 return 0;
 } 
