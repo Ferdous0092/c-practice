@@ -3,7 +3,7 @@ int main ()
 {
 
 int a;
-printf("%d")
+printf("%d", a);
 
 
 }
