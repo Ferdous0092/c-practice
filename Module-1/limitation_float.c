@@ -2,8 +2,8 @@
 int main ()
 {
 
-float a = 1000000000;
-printf("%d %lld", a, b);
+float a = 200.546541611;
+printf("%f %lld", a, b);
 
 return 0;
 }
