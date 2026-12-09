@@ -64,6 +64,6 @@ int main ()
     int a = 3, b = 20; 
     float dvd;
     dvd = b*1.0/a; 
-    printf("%f",dvd);
+    printf("%f", dvd);
     return 0; 
 }
