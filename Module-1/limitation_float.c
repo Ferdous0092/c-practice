@@ -25,3 +25,14 @@ return 0;
 } 
 
 */
+
+
+#include<stdio.h>
+int main ()
+{
+
+double a = 2005.546547895;
+printf("%lf", a);
+
+return 0;
+} 
