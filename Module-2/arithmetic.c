@@ -75,7 +75,6 @@ int main ()
 {
     int a = 3, b = 20; 
     int mod = b%a;
-    dvd = b*1.0/a; 
-    printf("%f", dvd);
+    printf("%d", dvd);
     return 0; 
 }
