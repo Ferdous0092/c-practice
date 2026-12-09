@@ -4,7 +4,7 @@ int main ()
 
 int a = 1000000000;
 long long int b = 1000000003;
-printf("%d", a);
+printf("%d %lld", a);
 
 return 0;
 }
