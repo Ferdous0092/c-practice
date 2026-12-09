@@ -2,7 +2,7 @@
 int main ()
 {
 
-int a = 1000000000;
+int a = 10000000000;
 printf("%d", a);
 
 return 0;
