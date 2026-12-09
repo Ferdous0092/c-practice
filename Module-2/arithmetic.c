@@ -57,7 +57,7 @@ int main ()
     printf("%d", dvd);
     return 0; 
 } */
-
+/*
 #include<stdio.h>
 int main ()
 {
@@ -69,3 +69,13 @@ int main ()
 }
 
 */
+
+#include<stdio.h>
+int main ()
+{
+    int a = 3, b = 20; 
+    float dvd;
+    dvd = b*1.0/a; 
+    printf("%f", dvd);
+    return 0; 
+}
