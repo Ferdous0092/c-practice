@@ -22,3 +22,13 @@ int main()
 
 }
     */
+
+    int main()
+{
+    int rahim, karim;
+    char p;
+    scanf("%d%c %d%c", &rahim, &p, &karim, &p);
+    printf("%d%% %d%%", rahim, karim);
+    return 0;
+
+}
