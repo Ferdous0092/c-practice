@@ -73,7 +73,7 @@ int main ()
 #include<stdio.h>
 int main ()
 {
-    int a = 3, b = 20; 
+    int a = 3, b = 22; 
     int mod = b%a;
     printf("%d", mod);
     return 0; 
