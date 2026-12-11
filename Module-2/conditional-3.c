@@ -5,7 +5,7 @@ int main ()
     scanf("%d", &tk);
     if (tk >= 5000)
     {
-        printf("Trip to Hamburg");
+        printf("Trip to Hamburg\n");
 
         if (tk >= 1000)
         {
