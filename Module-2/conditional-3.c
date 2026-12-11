@@ -11,7 +11,7 @@ int main ()
     else if (tk >= 10000)
 
     {
-        printf("T");
+        printf("Trip to Munich");
     }
 
     else if (tk >= 5)
