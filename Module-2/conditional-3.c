@@ -7,7 +7,7 @@ int main ()
     {
         printf("Trip to Hamburg\n");
 
-        if (tk >= 1000)
+        if (tk >= 10000)
         {
         printf("Trip to Munich");
         }
