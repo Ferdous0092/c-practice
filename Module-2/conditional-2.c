@@ -7,7 +7,9 @@ int main ()
         printf("Eat Pizza");
     }
 
-    else if (tk)
+    else if (tk >= 50)
+
+    
 
     else {
         printf("No Pizza");
