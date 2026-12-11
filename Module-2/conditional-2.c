@@ -15,7 +15,7 @@ int main ()
         printf("Eat Döner");
     }
 
-    else if ()
+    else if (tk >= 5)
 
     else {
         printf("No Food");
