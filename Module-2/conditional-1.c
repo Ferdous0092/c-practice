@@ -9,7 +9,7 @@ int main ()
     }
 
     else {
-        printf("No Pizza")
+        printf("No Pizza");
     }
      return 0; 
 }
