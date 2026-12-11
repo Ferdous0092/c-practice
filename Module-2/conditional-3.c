@@ -15,7 +15,7 @@ int main ()
         
     }
     else {
-        printf("Stay at Home")
+        printf("Stay at Home");
     }
 
 
