@@ -10,7 +10,7 @@ int main ()
     else if (tk >= 50)
 
     {
-        printf("")
+        printf("Eat Döner")
     }
 
     else {
