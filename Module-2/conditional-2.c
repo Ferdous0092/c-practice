@@ -10,11 +10,11 @@ int main ()
     else if (tk >= 50)
 
     {
-        printf("Eat Döner")
+        printf("Eat Döner");
     }
 
     else {
-        printf("No Pizza");
+        printf("No Food");
     }
      return 0; 
 }
