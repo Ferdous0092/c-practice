@@ -12,7 +12,7 @@ int main ()
         printf("Trip to Munich");
         }
         else {
-            printf("Come Back")
+            printf("Come Back");
         }
         
     }
