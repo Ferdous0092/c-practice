@@ -9,7 +9,9 @@ int main ()
 
     else if (tk >= 50)
 
-    
+    {
+        printf("")
+    }
 
     else {
         printf("No Pizza");
