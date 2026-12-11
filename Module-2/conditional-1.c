@@ -5,7 +5,7 @@ int main ()
     scanf("%d", tk);
     if (tk == 100)
     {
-        Eat Pizza
+        printf("Eat Pizza");
     }
      return 0; 
 }
