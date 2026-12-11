@@ -3,7 +3,7 @@
     {
         int x = 5;
         if (x < 10) {
-            printf("hello ");
+            printf("hello");
         }
         if (x == 5) {
             printf("hi");
