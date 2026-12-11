@@ -9,7 +9,7 @@ int main ()
 
         if (tk >= 10000)
         {
-        printf("Trip to Munich
+        printf("Trip to Munich\n;
         }
         else {
             printf("Come Back");
