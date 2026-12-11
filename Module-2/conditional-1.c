@@ -3,6 +3,6 @@ int main ()
  {
     int tk;
     scanf("%d", tk);
-    
+    if ()
      return 0; 
 }
