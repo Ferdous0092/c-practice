@@ -15,6 +15,8 @@ int main ()
         printf("Eat Döner");
     }
 
+    else if ()
+
     else {
         printf("No Food");
     }
