@@ -1,4 +1,4 @@
-'''#include<stdio.h>
+#include<stdio.h>
 int main ()
  {
     int tk;
@@ -13,7 +13,7 @@ int main ()
     }
      return 0; 
 }
-'''
+
 
 
 
