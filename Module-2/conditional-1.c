@@ -2,6 +2,7 @@
 int main ()
  {
     int tk;
-    scanf("%d", tk)
+    scanf("%d", tk);
+    
      return 0; 
 }
