@@ -3,7 +3,7 @@ int main ()
  {
     int tk;
     scanf("%d", &tk);
-    if (tk >= 1)
+    if (tk >= 5000)
     {
         printf("Eat Pizza");
     }
