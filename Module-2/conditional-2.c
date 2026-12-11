@@ -3,7 +3,7 @@
 int main ()
  {
     int tk;
-    scanf("%d", &tk);
+    scanf("%d", &geld);
     if (tk >= 100)
     {
         printf("Eat Pizza");
