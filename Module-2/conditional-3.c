@@ -6,8 +6,10 @@ int main ()
     if (tk >= 5000)
     {
         printf("Trip to Hamburg");
-        if (tk >= 1000)
+        if (tk >= 1000){
         printf("")
+        }
+        
     }
 
 
