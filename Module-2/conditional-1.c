@@ -3,6 +3,9 @@ int main ()
  {
     int tk;
     scanf("%d", tk);
-    if ()
+    if (tk == 100)
+    {
+        
+    }
      return 0; 
 }
