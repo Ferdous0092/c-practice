@@ -2,6 +2,6 @@
 int main ()
  {
     int tk;
-    scanf("%d")
+    scanf("%d", tk)
      return 0; 
 }
