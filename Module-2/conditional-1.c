@@ -1,6 +1,7 @@
 #include<stdio.h>
 int main ()
  {
-    int 
+    int tk;
+    scanf("%d")
      return 0; 
 }
