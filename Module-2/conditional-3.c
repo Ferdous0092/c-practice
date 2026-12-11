@@ -8,10 +8,10 @@ int main ()
         printf("Trip to Hamburg");
     }
 
-    else if (tk >= 10)
+    else if (tk >= 10000)
 
     {
-        printf("Eat Döner");
+        printf("T");
     }
 
     else if (tk >= 5)
