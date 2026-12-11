@@ -16,6 +16,7 @@ int main ()
     }
 
     else if (tk >= 5)
+    
 
     else {
         printf("No Food");
