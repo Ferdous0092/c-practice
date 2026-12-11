@@ -7,7 +7,7 @@ int main ()
         printf("Eat Pizza");
     }
 
-    else if ( tk)
+    else if (tk)
 
     else {
         printf("No Pizza");
