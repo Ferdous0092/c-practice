@@ -3,7 +3,7 @@
 int main()
 {
    int i;
-   for (i=10;i<=20;i=i-2)
+   for (i=10;i>=;i=i-2)
    {
     printf("%d\n", i);
    } 
