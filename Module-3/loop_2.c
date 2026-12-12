@@ -73,7 +73,7 @@
 int main()
 {
    int i;
-   for (i=1;i<;i=i-2)
+   for (i=1;i<=12;i=i+1)
    {
     
    if (i==5)
