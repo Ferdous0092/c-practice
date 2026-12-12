@@ -80,7 +80,7 @@ int main()
    } 
    if (i=5)
    {
-    printf("Get Ready!");
+    printf("Get Ready!\n");
    }
 
    printf("Lift off!");
