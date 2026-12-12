@@ -76,7 +76,7 @@ int main()
    for (i=1;i<=12;i=i+1)
    {
     
-   if (i4=)
+   if (i/4==0)
    {
     printf("Get Ready!\n");
    }
