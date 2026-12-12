@@ -132,6 +132,8 @@
 
 #include <stdio.h>
 
+#include <stdio.h>
+
 int main()
 {
     int i;
@@ -139,10 +141,10 @@ int main()
 
     for (i = 1; i <= 12; i = i + 1)
     {
-        if (i%4 == 0)
+        if (i % 4 == 0)
         {
-            printf("Check Sensor\n");
-           
+            printf("Check sensor\n");
+            checks = checks + 1;
         }
         else
         {
@@ -150,6 +152,7 @@ int main()
         }
     }
 
+    printf("Total checks: %d\n", checks);
 
     return 0;
 }
