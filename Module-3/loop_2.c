@@ -120,7 +120,7 @@ int main()
 
     for (i = 1; i <= 12; i = i + 1)
     {
-        if (i/4 == 0)
+        if (i/4 = 0)
         {
             printf("Check Sensor\n");
         }
