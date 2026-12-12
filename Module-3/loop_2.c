@@ -55,7 +55,7 @@ int main()
    } 
    printf("Get ready!");
 
-   for (i=19;i>=7;i=i-1)
+   for (i=3;i>=;i=i-1)
 
     return 0;
 }
