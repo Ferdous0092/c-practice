@@ -78,7 +78,7 @@ int main()
     printf("%d\n", i);
     
    } 
-   if (i==5)
+   if (i=5)
    {
     printf("Get Ready!\n");
    }
