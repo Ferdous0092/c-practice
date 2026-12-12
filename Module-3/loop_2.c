@@ -122,7 +122,7 @@ int main()
     {
         if (i/4 == 0)
         {
-            printf("Get ready!\n");
+            printf("Check Sensor\n");
         }
         else
         {
