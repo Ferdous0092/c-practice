@@ -32,7 +32,7 @@
 int main()
 {
    int i;
-   for (i=10;i<=20;i=i-1)
+   for (i=10;i<=2;i=i-1)
    {
     printf("%d\n", i);
    } 
