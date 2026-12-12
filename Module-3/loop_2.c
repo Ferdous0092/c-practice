@@ -76,8 +76,11 @@ int main()
    for (i=19;i>=1;i=i-2)
    {
     
-    
-
+   if (i==5)
+   {
+    printf("Get Ready!\n");
+   }
+   
 
    } 
    
