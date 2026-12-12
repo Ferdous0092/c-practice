@@ -51,8 +51,9 @@ int main()
    for (i=19;i>=7;i=i-1)
    {
     printf("%d\n", i);
-    printf("Get ready!")
+    
    } 
+   printf("Get ready!")
 
     return 0;
 }
