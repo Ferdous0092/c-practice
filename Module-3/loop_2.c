@@ -142,7 +142,7 @@ int main()
         if (i%4 == 0)
         {
             printf("Check Sensor\n");
-           printf("%d"\n");
+           printf("%d", checks\n);
         }
         else
         {
