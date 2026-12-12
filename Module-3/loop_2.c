@@ -67,21 +67,21 @@
 
 
 
-//Q. Challenge: Rocket countdown 🚀
-Take your odd-number loop and turn it into a countdown. Print the odd numbers between 1 and 20 from largest to smallest. When you reach 5, print Get ready! in its place. After the countdown ends, print Lift off!
+// //Q. Challenge: Rocket countdown 🚀
+// Take your odd-number loop and turn it into a countdown. Print the odd numbers between 1 and 20 from largest to smallest. When you reach 5, print Get ready! in its place. After the countdown ends, print Lift off!
 
-Your output should look like this:
-19
-17
-15
-13
-11
-9
-7
-Get ready!
-3
-1
-Lift off!
+// Your output should look like this:
+// 19
+// 17
+// 15
+// 13
+// 11
+// 9
+// 7
+// Get ready!
+// 3
+// 1
+// Lift off!
 
 
 
