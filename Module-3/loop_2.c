@@ -135,7 +135,7 @@
 int main()
 {
     int i;
-    int checks;
+    int checks = 0;
 
     for (i = 1; i <= 12; i = i + 1)
     {
