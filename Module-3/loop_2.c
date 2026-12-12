@@ -80,7 +80,7 @@ int main()
    } 
    if (i=5)
    {
-    printf()
+    printf("Get Ready!");
    }
 
    for (i=3;i>=1;i=i-2)
