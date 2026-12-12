@@ -48,7 +48,7 @@
 int main()
 {
    int i;
-   for (i=19;i>=7;i=i-1)
+   for (i=19;i>=7;i=i-2)
    {
     printf("%d\n", i);
     
