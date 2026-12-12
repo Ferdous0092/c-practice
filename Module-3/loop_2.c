@@ -120,7 +120,7 @@ int main()
 
     for (i = 1; i <= 1; i = i + 1)
     {
-        if (i 5)
+        if (i/4 == 0)
         {
             printf("Get ready!\n");
         }
