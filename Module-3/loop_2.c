@@ -118,9 +118,9 @@ int main()
 {
     int i;
 
-    for (i = 1; i <= 1; i = i - 2)
+    for (i = 1; i <= 1; i = i + 1)
     {
-        if (i == 5)
+        if (i 5)
         {
             printf("Get ready!\n");
         }
