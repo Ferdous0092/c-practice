@@ -109,7 +109,25 @@
 // }
 
 
-
+// Challenge: Sensor check
+// You’re testing 12 sensors, numbered 1 through 12. Use one for loop to go through them in order.
+// - If the sensor number is a multiple of 4, print Check sensor in place of its number.
+// - For every other sensor, print its number.
+// - After the loop, print how many sensors were flagged. Have your program count them as it goes.
+// Expected output:
+// 1
+// 2
+// 3
+// Check sensor
+// 5
+// 6
+// 7
+// Check sensor
+// 9
+// 10
+// 11
+// Check sensor
+// Total checks: 3
 
 
 #include <stdio.h>
