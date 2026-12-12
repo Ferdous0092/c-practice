@@ -74,7 +74,7 @@ int main()
 {
     int i;
 
-    for (i = 19; i >= 1; i = i - 2)
+    for (i = 17; i >= 1; i = i - 2)
     {
         if (i == 5)
         {
