@@ -80,7 +80,10 @@ int main()
    {
     printf("Get Ready!\n");
    }
-   
+   else
+        {
+            printf("%d\n", i);
+        }
 
    } 
    
