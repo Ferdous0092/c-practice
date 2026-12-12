@@ -51,6 +51,7 @@ int main()
    for (i=19;i>=7;i=i-1)
    {
     printf("%d\n", i);
+    printf("Lift ")
    } 
 
     return 0;
