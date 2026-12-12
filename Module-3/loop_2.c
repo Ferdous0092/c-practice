@@ -72,22 +72,21 @@
 
 int main()
 {
-   int i;
-   for (i=1;i<=12;i=i+1)
-   {
-    
-   if (i/4==0)
-   {
-    printf("Get Ready!\n");
-   }
-   else
+    int i;
+
+    for (i = 19; i >= 1; i = i - 2)
+    {
+        if (i == 5)
+        {
+            printf("Get ready!\n");
+        }
+        else
         {
             printf("%d\n", i);
         }
+    }
 
-   } 
-   
-   printf("Lift off!");
+    printf("Lift off!\n");
 
     return 0;
 }
