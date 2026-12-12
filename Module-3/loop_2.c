@@ -73,12 +73,12 @@
 int main()
 {
    int i;
-   for (i=19;i>=7;i=i-2)
+   for (i=19;i>=1;i=i-2)
    {
     printf("%d\n", i);
     
    } 
-   if
+   if (i=)
 
    for (i=3;i>=1;i=i-2)
      {
