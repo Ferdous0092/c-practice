@@ -130,9 +130,6 @@ int main()
         }
     }
 
-    
-    
-    printf("Lift off!\n");
 
     return 0;
 }
