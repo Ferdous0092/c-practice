@@ -53,7 +53,7 @@ int main()
     printf("%d\n", i);
     
    } 
-   printf("Get ready!")
+   printf("Get ready!");
 
     return 0;
 }
