@@ -85,6 +85,33 @@
 
 
 
+// #include <stdio.h>
+
+// int main()
+// {
+//     int i;
+
+//     for (i = 19; i >= 1; i = i - 2)
+//     {
+//         if (i == 5)
+//         {
+//             printf("Get ready!\n");
+//         }
+//         else
+//         {
+//             printf("%d\n", i);
+//         }
+//     }
+
+//     printf("Lift off!\n");
+
+//     return 0;
+// }
+
+
+
+
+
 #include <stdio.h>
 
 int main()
