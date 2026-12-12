@@ -83,11 +83,6 @@ int main()
     printf("Get Ready!");
    }
 
-   for (i=3;i>=1;i=i-2)
-     {
-    printf("%d\n", i);
-    
-   }
    printf("Lift off!");
 
     return 0;
