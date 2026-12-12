@@ -55,5 +55,7 @@ int main()
    } 
    printf("Get ready!");
 
+   for 
+
     return 0;
 }
