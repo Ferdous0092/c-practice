@@ -78,7 +78,7 @@ int main()
     printf("%d\n", i);
     
    } 
-   printf("Get ready!\n");
+   if
 
    for (i=3;i>=1;i=i-2)
      {
