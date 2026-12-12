@@ -118,7 +118,7 @@ int main()
 {
     int i;
 
-    for (i = 1; i <= 1; i = i + 1)
+    for (i = 1; i <= 12; i = i + 1)
     {
         if (i/4 == 0)
         {
