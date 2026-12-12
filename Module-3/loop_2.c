@@ -79,7 +79,9 @@ int main()
     
    } 
    if (i=5)
-   
+   {
+    printf()
+   }
 
    for (i=3;i>=1;i=i-2)
      {
