@@ -60,7 +60,7 @@ int main()
     printf("%d\n", i);
     
    }
+   printf("Lift off!");
 
-   
     return 0;
 }
