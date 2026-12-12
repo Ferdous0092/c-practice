@@ -78,7 +78,8 @@ int main()
     printf("%d\n", i);
     
    } 
-   if (i=)
+   if (i=5)
+   
 
    for (i=3;i>=1;i=i-2)
      {
