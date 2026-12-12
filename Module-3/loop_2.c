@@ -77,6 +77,8 @@ int main()
    {
     printf("%d\n", i);
     
+
+    
    } 
    if (i=5)
    {
